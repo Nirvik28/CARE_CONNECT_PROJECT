@@ -1,0 +1,164 @@
+/* Container for the whole emergency page */
+.emergency-page {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem 2.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a1a1a;
+  max-width: 720px;
+  margin: 3rem auto 4rem;
+}
+
+/* Section boxes with subtle border and shadow */
+.emergency-page section {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: inset 0 0 8px #ececec;
+  border: 1px solid #ddd;
+}
+
+/* Section headings */
+.emergency-page h2 {
+  color: #d14343;
+  border-bottom: 2px solid #d14343;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Speed dial contact buttons */
+.emergency-page .flex-wrap button {
+  background: #e3f2fd;
+  color: #1565c0;
+  border: 2px solid transparent;
+  padding: 0.5rem 1.2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(21, 101, 192, 0.3);
+}
+
+.emergency-page .flex-wrap button:hover {
+  background: #1565c0;
+  color: white;
+  border-color: #0d47a1;
+  box-shadow: 0 4px 14px rgba(13, 71, 161, 0.6);
+}
+
+/* Ambulance booking buttons */
+.emergency-page .flex-col button {
+  background-color: #d32f2f;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 0.7rem;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(211, 47, 47, 0.4);
+  cursor: pointer;
+}
+
+.emergency-page .flex-col button:hover {
+  background-color: #b71c1c;
+  box-shadow: 0 6px 14px rgba(183, 28, 28, 0.7);
+}
+
+/* Loading and error message texts */
+.emergency-page p {
+  font-style: italic;
+  color: #666;
+}
+
+/* Make map section visually distinct */
+.emergency-page > section:last-child {
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .emergency-page {
+    padding: 1.5rem 1.5rem;
+    margin: 2rem 1rem 3rem;
+  }
+
+  .emergency-page .flex-wrap button,
+  .emergency-page .flex-col button {
+    width: 100%;
+    text-align: center;
+  }
+}
+.ambulance-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.ambulance-number {
+  flex-grow: 1;
+  font-weight: 600;
+}
+.ambulance-input-edit {
+  flex-grow: 1;
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ea1f1f;
+  border-radius: 6px;
+}
+.ambulance-call-btn, .edit-btn, .save-btn, .add-btn {
+  background: #ea1f1f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.edit-btn {
+  background: #ffa500;
+  color: #333;
+}
+.save-btn {
+  background: #22bb33;
+}
+.add-btn {
+  background: #0088ff;
+}
+.add-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+.voice-btn {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+.voice-btn:hover {
+  background-color: #2563eb;
+}
+.contact-btn {
+  background-color: #bfdbfe;
+  color: #1e40af;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin: 0.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 6px #1e40af44;
+}
+.contact-btn:hover {
+  background-color: #93c5fd;
+}

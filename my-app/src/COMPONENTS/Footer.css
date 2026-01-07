@@ -1,0 +1,42 @@
+.footer {
+  position:fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem 0;
+  background-color: #1c61c8;
+  color: #ccc;
+  text-align: center;
+  border-top: 3px solid #00aaff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 -2px 10px rgba(14, 93, 183, 0.5);
+  user-select: none;
+  z-index: 100;
+}
+
+.footer-text {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.05rem;
+}
+
+/*.footer {
+  width: 100%;
+  padding: 1rem 0;
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  border-top: 3px solid #00aaff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+  user-select: none;
+  z-index: 100; 
+}
+
+.footer-text {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.05rem;
+}*/

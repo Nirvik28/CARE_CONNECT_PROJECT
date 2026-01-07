@@ -1,0 +1,30 @@
+HospitalID , Name                                   , Address/Area (from screenshot)                     , City/State        , Type                ,LATITUDE ,LONGITUDE
+1, Medline Nursing Home                   ," 48/30, Purna Chandra Mitra Ln                      "," Kolkata, WB       ", Medical clinic      ,22.50539762,88.34847168
+2, Fortis Hospital and Kidney Institute   ," 111A, Rash Behari Ave                             "," Kolkata, WB       ", Hospital            ,22.51836954,88.35584549
+3, Lions North Calcutta Hospital & Medical," 141, Regent Park, Ranikuthi                        "," Kolkata, WB       ", General hospital    ,22.4818584,88.35410636
+4, Golf View Healthcare & Research Centre ," 1F, Golf Club Rd                                   "," Kolkata, WB       ", Private hospital    ,22.49616074,88.35096134
+5, Sri Aurobindo Seva Kendra (EE...)      ," 1H, Gariahat Rd S                                  "," Kolkata, WB       ", General hospital    ,22.50336612,88.3644637
+6, Woodlands Multispeciality Hospital     ," 8/5, Alipore Rd                                    "," Kolkata, WB       ", General hospital    ,22.53235079,88.32920275
+7, CARE POINT                             ," 15A, Purna Chandra Mitra Ln                        "," Kolkata, WB       ", Medical center      ,22.50335933,88.34741577
+8, Kolkata Port Trust Hospital            ," Block a, 1, Diamond Harbour Rd                     "," Kolkata, WB       ", Hospital            ,22.51794872,88.32135738
+9, Manipal Hospitals                      ," 97A, Southern Ave                                  "," Kolkata, WB       ", Hospital            ,22.51290632,88.36771221
+10, B.P. Poddar Hospital & Medical Research," 71/1, Humayun Kabir Sarani                         "," Kolkata, WB       ", General hospital    ,22.51188789,88.33202204
+11, IRIS Multispeciality Hospital          ," 82/1, Raja Subodh Chandra Mullick Rd               "," Kolkata, WB       ", General hospital    ,22.47933586,88.37588715
+12, Tapan Sinha Memorial Hospital          , Mahanayak Uttamkumar Sarani (F8PR+JP2 landmark)    ," Kolkata, WB       ", Government hospital ,22.48674419,88.34181151
+13, RSV Hospital Pvt. Ltd.                 ," 40, Deshpran Sasmal Rd                             "," Kolkata, WB       ", General hospital    ,22.50322522,88.34457897
+14, M R Bangur Hospital                    ," 249, Deshpran Sasmal Rd                            "," Kolkata, WB       ", Government hospital ,22.49952839,88.34638918
+15, Manipal Hospitals – Dhakuria           ," C.I.T Scheme, Gariahat Rd                          "," Kolkata, WB       ", Private hospital    ,22.51352669,88.35270215
+16, Mohan Clinic                           ," 46, Lake Temple Rd                                 "," Kolkata, WB       ", Private hospital    ,22.51089406,88.34824198
+17, Corporate Diagnostic Centre            ," Shaila Towers J?1/16, EP & GP Block                "," Kolkata, WB       ", Hospital            ,22.57091814,88.4354927
+18, Ayurvedic Hospital Salt Lake           ," HCHJ+4WC, Street Number 11                         "," Kolkata, WB       ", Hospital            ,22.57788013,88.43222641
+19, Calcutta Heart Clinic & Hospital       ," HC 4, 1st Cross Rd                                 "," Kolkata, WB       ", Hospital            ,22.57540969,88.41832571
+20, Manipal Hospitals Broadway             ," JC?16 & 17, No. 3A, Broadway Rd                    "," Kolkata, WB       ", Private hospital    ,22.56855398,88.41157799
+21, Rotary Techno Netralaya                , (address as per screenshot)                        ," Kolkata, WB       ", Eye care center     ,22.57769137,88.43332378
+22, H P Ghosh Hospital                     ," 2, Block, HB 36 /A                                 "," Kolkata, WB       ", Hospital            ,22.57590288,88.4173404
+23, ECHS Polyclinic Salt Lake              ," Kolkata, West Bengal                               "," Kolkata, WB       ", General hospital    ,22.57575893,88.42468638
+24, Central Ayurveda Research Institute    , 4 (address line shown)                             ," Kolkata, WB       ", Research institute  ,22.578192,88.43208276
+25, National Research Institute of ...     , HCHJ+8W8 (plus address line)                       ," Kolkata, WB       ", Hospital            ,22.57857831,88.43242608
+26, Composite Hospital                     , NH12                                               , (near Kolkata)    , Hospital            ,22.58226809,88.43509937
+27, Parkview Super Speciality Hospital     ," HB 36 –A/4 & A/5/1, Salt Lake Bypass               "," Kolkata, WB       ", Hospital            ,22.57530709,88.4173869
+28, Kolkata CN Block sector 5 Techno ...   , HCGJ+99M                                           ," Kolkata, WB       ", Hospital            ,22.57609928,88.43105537
+29, DR JJ Medical Centre                   ," Kolkata, West Bengal                               "," Kolkata, WB       ", Medical center      ,22.56778875,88.43474529

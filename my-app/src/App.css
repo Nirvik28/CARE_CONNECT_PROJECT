@@ -1,0 +1,343 @@
+
+/* General Layout */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb;
+  /*background-image: url('./COMPONENTS/image.png');*/
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+}
+
+
+/* App Container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content */
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Title */
+.app-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #358dd1; /* Indigo */
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Card */
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(85, 67, 67, 0.859);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* REMOVE the line below! */
+  /* background: #fff; */
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Titles */
+.card-title {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* Gradients */
+.gradient-indigo { background: linear-gradient(135deg, #eef2ff, #c7d2fe); }
+.gradient-blue { background: linear-gradient(135deg, #eff6ff, #bfdbfe); }
+.gradient-gray { background: linear-gradient(135deg, #f3f4f6, #e5e7eb); }
+.gradient-yellow { background: linear-gradient(135deg, #fef9c3, #fef08a); }
+.gradient-purple { background: linear-gradient(135deg, #f5f3ff, #e9d5ff); }
+.gradient-pink { background: linear-gradient(135deg, #fce7f3, #fbcfe8); }
+.gradient-green { background: linear-gradient(135deg, #dcfce7, #bbf7d0); }
+.gradient-teal { background: linear-gradient(135deg, #ccfbf1, #99f6e4); }
+.gradient-red { background: linear-gradient(135deg, #fee2e2, #fecaca); }
+.gradient-orange { background: linear-gradient(135deg, #ffedd5, #fed7aa); }
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.8s forwards;
+  animation-delay: 0.2s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.login-corner-button {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 8px 12px;
+  font-size: 16px;
+  border: none;
+  background-color: #008cba;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.login-corner-button:hover {
+  background-color: #005f75;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  max-width: 400px;
+  width: 90%;
+}
+.appointment-wrapper {
+  max-width: 850px;
+  margin: 40px auto;
+  background: #f4eaff;
+  padding: 30px 20px 30px 20px;
+  border-radius: 18px;
+  box-shadow: 0 6px 24px rgba(94,0,128,0.16);
+}
+
+.main-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: left;
+  color: #22203f;
+}
+
+.appointment-boxes {
+  display: flex;
+  gap: 32px;
+  justify-content: space-between;
+}
+
+.form-container, .list-container {
+  background: #e5d3fa;
+  flex: 1;
+  padding: 30px 24px;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(128,32,184,0.08);
+  min-width: 290px;
+}
+
+.form-title, .list-title {
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #262057;
+}
+
+.form-container form input {
+  display: block;
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 11px;
+  border-radius: 8px;
+  border: 1px solid #b7a3e6;
+  background: #f2eaff;
+  font-size: 1rem;
+  color: #22203f;
+}
+
+.form-btn {
+  display: block;
+  width: 100%;
+  background: #9333ea;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  margin-top: 11px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.form-btn:hover {
+  background: #a55cff;
+}
+
+.voice-btn {
+  background: #ede9fe;
+  color: #752aff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-top: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 1px 6px rgba(128,32,184,0.07);
+}
+
+.voice-btn:hover {
+  background: #d8b4fa;
+  color: #5b21b6;
+}
+
+.list-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.appt-item {
+  background: #fcf9ff;
+  margin-bottom: 10px;
+  padding: 14px;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px #decfff20;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.02rem;
+}
+.emergency-btn {
+  background: #d90429;
+  color: #fff;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  box-shadow: 0 4px 20px rgba(217, 4, 41, 0.10);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.emergency-btn:hover {
+  background: #a1031d;
+  transform: scale(1.04);
+}
+.appointment-btn {
+  background: #6f4fd2;
+  color: white;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  box-shadow: 0 2px 10px rgba(111,79,210,0.10);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.appointment-btn:hover {
+  background: #543ba0;
+}
+.map-placeholder {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+/* Dialog for nearest hospital */
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.dialog-box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 18px 20px;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(15,23,42,0.25);
+}
+
+.dialog-box h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  color: #111827;
+}
+
+.dialog-box p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.dialog-actions {
+  margin-top: 12px;
+  text-align: right;
+}
+
+.dialog-actions button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.dialog-actions button:hover {
+  background: #1d4ed8;
+}
+
+.show-map-btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #0ea5e9;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.show-map-btn:hover {
+  background: #0284c7;
+}
+
